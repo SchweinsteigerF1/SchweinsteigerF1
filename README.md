@@ -1,6 +1,6 @@
 <div align="center">
 
-# Eae! Eu sou o SchweinsteigerF
+# Eae! Eu sou o SchweinsteigerF1
 
 **13 anos • Brasil • Desenvolvedor Full-Stack**
 
@@ -24,7 +24,7 @@ Não fico preso a uma única tecnologia. Se dá pra aprender e construir algo in
 - Desenvolvedor Full-Stack em constante evolução.
 - I use Arch, by the way.
 - Gosto de criar meus próprios projetos, não só seguir tutoriais.
-- Curto Stardew Valley e Dead Cells.
+- Curto Stardew Valley, Dead Cells e Fórmula 1.
 - Sempre explorando novas tecnologias e ideias.
 - Antes de dizer que eu uso IA pra tudo só por causa da minha idade, pense: *"Se esse cara tivesse usando IA pra tudo, ele não estaria estudando."*
 
@@ -55,10 +55,16 @@ Não tenho intenção de parar em uma única stack.
 
 Meus projetos, experimentos e ideias ficam por aqui. Cada repositório representa algo que construí, estou aprendendo ou quero levar mais longe.
 
+<div align="center">
+  <img height="165em" src="https://streak-stats.demolab.com/?user=SchweinsteigerF1&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img height="165em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=SchweinsteigerF1&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
+</div>
+
 ---
 
 <div align="center">
 
-#### SchweinsteigerF
+#### SchweinsteigerF1
 
 </div>
+

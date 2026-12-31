@@ -24,8 +24,9 @@ Não fico preso a uma única tecnologia. Se dá pra aprender e construir algo in
 - Desenvolvedor Full-Stack em constante evolução.
 - I use Arch, by the way.
 - Gosto de criar meus próprios projetos, não só seguir tutoriais.
-- Curto Stardew Valley.
+- Curto Stardew Valley e Dead Cells.
 - Sempre explorando novas tecnologias e ideias.
+- Antes de dizer que eu uso IA pra tudo só por causa da minha idade, pense: *"Se esse cara tivesse usando IA pra tudo, ele não estaria estudando."*
 
 ## Meu ambiente
 

@@ -26,7 +26,7 @@ Não fico preso a uma única tecnologia. Se dá pra aprender e construir algo in
 - Gosto de criar meus próprios projetos, não só seguir tutoriais.
 - Curto Stardew Valley, Dead Cells e Fórmula 1.
 - Sempre explorando novas tecnologias e ideias.
-- Antes de dizer que eu uso IA pra tudo só por causa da minha idade, pense: *"Se esse cara tivesse usando IA pra tudo, ele não estaria estudando."*
+- *Antes de assumir que eu uso IA pra tudo por causa da minha idade, olha meus projetos e o que estou aprendendo!*
 
 ## Meu ambiente
 
